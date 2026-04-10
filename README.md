@@ -14,4 +14,9 @@ Flutter
 
 4. Execute o projeto:
 "flutter run"
+ 
+ 
+## Pictures
 
+![Screen](assets/Splash.png)
+![Screen](assets/Home.png)
